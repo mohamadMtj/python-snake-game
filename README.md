@@ -143,11 +143,11 @@ The snake is composed of multiple Turtle segments and moves by updating the posi
 
 ### 🍎 Food
 
-The Food class creates a small circular object and places it at random coordinates on the screen whenever the snake eats it. :contentReference[oaicite:3]{index=3}
+The Food class creates a small circular object and places it at random coordinates on the screen whenever the snake eats it. [oaicite:3]{index=3}
 
 ### 🏆 Scoreboard
 
-The Scoreboard class manages the current score and high score. The high score is stored in `data.txt` so it can persist between game sessions. :contentReference[oaicite:4]{index=4}
+The Scoreboard class manages the current score and high score. The high score is stored in `data.txt` so it can persist between game sessions. [oaicite:4]{index=4}
 
 ---
 
@@ -163,7 +163,7 @@ The main game loop continuously:
 6. Checks for wall collisions.
 7. Checks for tail collisions.
 
-These interactions are handled in the main game loop. :contentReference[oaicite:5]{index=5}
+These interactions are handled in the main game loop. [oaicite:5]{index=5}
 
 ---
 
