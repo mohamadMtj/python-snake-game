@@ -74,7 +74,7 @@ python-snake-game/
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/yourusername/python-snake-game.git
+git clone https://github.com/mohamadMtj/python-snake-game.git
 ```
 
 ### 2. Navigate to the project
